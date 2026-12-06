@@ -12,25 +12,33 @@ Published case studies distinguish implemented functionality from planned work a
 
 ## Product screenshots
 
-These are captures of the existing applications, not generated mockups. Club branding is shown with approval. No sign-in was performed and no member records or financial details are displayed. Screenshots demonstrate the visible interfaces, not authenticated workflow correctness.
+[Browse the full 17-image screenshot gallery](SCREENSHOTS.md) — dashboards, member management, billing, room configuration, profile, ledger, room search, services, and mobile navigation.
 
-### Club360 — staff sign-in
+These are actual application captures with personal and financial content redacted. Club360 workflow images are archived; signed-in member views are fresh UAT captures. Mobile views are browser captures, not physical-device tests.
 
-![Club360 staff sign-in screen with empty login fields](assets/screenshots/club360-desktop.jpg)
+### Dashboard metrics
 
-*Actual UAT staff sign-in interface. This is not an authenticated dashboard capture.*
+**Archived capture · redacted**
 
-### Member portal — desktop
+![Dashboard metrics](assets/screenshots/club360-dashboard.jpg)
 
-![Member portal desktop sign-in screen with empty member code and password fields](assets/screenshots/member-desktop.jpg)
+Archived dashboard excerpt. Operational metrics and percentage deltas are redacted; this is not a current operational report.
 
-*Actual member PWA at a desktop viewport.*
+### Signed-in desktop dashboard
 
-### Member portal — narrow viewport
+**Fresh UAT capture · redacted**
 
-<img src="assets/screenshots/member-mobile.jpg" alt="Member portal at a narrow browser viewport, showing sign-in and the PWA installation prompt" width="320">
+![Signed-in desktop dashboard](assets/screenshots/member-dashboard-desktop.jpg)
 
-*Narrow browser viewport showing the sign-in page and PWA installation prompt; not a physical-device test.*
+Actual configured test-account session. Membership values, personal identity, dues amount, and financial status are obscured.
+
+### Signed-in mobile-layout dashboard
+
+**Fresh UAT capture · redacted**
+
+<img src="assets/screenshots/member-dashboard-mobile.jpg" alt="Signed-in mobile-layout dashboard" width="320">
+
+The same actual PWA at a 430-pixel browser viewport. Personal and financial values are obscured. Not a physical-phone or native Android test.
 
 ## How I work
 [How I work with AI agents](workflow/how-i-work-with-ai-agents.md) — scoping, API reuse, review, validation, and honest release reporting.
@@ -41,5 +49,5 @@ Claims about deployments, performance, adoption, or business impact will be incl
 ## Publication boundaries
 No customer data, credentials, internal service addresses, or proprietary application code will be published. Any future code examples will undergo ownership and security checks and include explicit licensing terms.
 
-## Next additions
-Deeper walkthroughs of the two documented solutions, supported by approved screenshots of authenticated workflows with sensitive details redacted.
+## Portfolio focus
+The two documented solutions, their implementation decisions, and actual screenshot evidence. No unrelated runnable demonstration tools are included.
