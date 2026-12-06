@@ -21,6 +21,20 @@ I defined the modernization brief and the screen-by-screen approach, supplied bu
 
 AI agents supported coding and technical investigation. My role was to keep that work aligned with business requirements and distinguish plausible output from evidence of correct behavior.
 
+## Sanitized architecture
+
+This conceptual view summarizes the application relationships described in the project records. It is not an audited deployment map.
+
+```mermaid
+flowchart LR
+    Staff["Staff and administrators"] --> Web["React web interface"]
+    Web --> API["Business API layer"]
+    API --> Data[("SQL-backed business data")]
+    Legacy["Existing Windows workflows"] -.->|Requirements and API reuse where available| API
+```
+
+The dotted link represents modernization input and potential API reuse, not a verified runtime connection from the Windows application. The API and data layers are logical groupings, not claims about individual servers, databases, or a uniform implementation across every module. Separate live and UAT projects are documented; their physical deployment topology is intentionally not depicted. Replit Agent supports development and is not shown as a runtime dependency.
+
 ## Implementation approach
 
 ### Establish a shared web foundation
