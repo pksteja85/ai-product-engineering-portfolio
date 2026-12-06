@@ -5,12 +5,12 @@ A curated portfolio of business applications and tools developed using AI-assist
 ## Case-study roadmap
 | Project | Focus | Documentation |
 | --- | --- | --- |
-| Club360 | Business operations and legacy modernization | In preparation |
-| Member application | PWA, Android delivery, and API integration | In preparation |
+| Club360 | Business operations and legacy modernization | [Read case study](case-studies/club360.md) |
+| Member application | PWA, Android delivery, and API integration | [Read case study](case-studies/member-app.md) |
 | CRM tooling | Business workflows and access control | In preparation |
 | Voice ordering | AI-assisted order capture | In preparation |
 
-Each case study will distinguish implemented functionality from planned work and include my contribution, technical decisions, validation evidence, and known limitations.
+Published case studies distinguish implemented functionality from planned work and describe my contribution, technical decisions, validation evidence, and known limitations.
 
 ## Evidence standard
 Claims about deployments, performance, adoption, or business impact will be included only with supporting evidence. Prototypes and simulations will be labeled explicitly.
@@ -19,4 +19,4 @@ Claims about deployments, performance, adoption, or business impact will be incl
 No customer data, credentials, internal service addresses, or proprietary application code will be published. Any future code examples will undergo ownership and security checks and include explicit licensing terms.
 
 ## Next additions
-Club360 and member-application case studies, followed by a verified runnable example.
+A verified runnable example, followed by CRM and voice-ordering case studies.
