@@ -21,6 +21,14 @@ I defined the modernization brief and the screen-by-screen approach, supplied bu
 
 AI agents supported coding and technical investigation. My role was to keep that work aligned with business requirements and distinguish plausible output from evidence of correct behavior.
 
+## Product screenshots
+
+These are captures of the existing applications, not generated mockups. Club branding is shown with approval. No sign-in was performed and no member records or financial details are displayed. Screenshots demonstrate the visible interfaces, not authenticated workflow correctness.
+
+![Club360 staff sign-in screen](../assets/screenshots/club360-desktop.jpg)
+
+*Actual UAT staff sign-in screen with empty login fields. No authenticated operations are demonstrated by this image.*
+
 ## Sanitized architecture
 
 This conceptual view summarizes the application relationships described in the project records. It is not an audited deployment map.
