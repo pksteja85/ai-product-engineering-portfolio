@@ -17,19 +17,33 @@ After confirming that login worked, I requested a sideloadable Android build for
 
 ## Product screenshots
 
-These are captures of the existing applications, not generated mockups. Club branding is shown with approval. No sign-in was performed and no member records or financial details are displayed. Screenshots demonstrate the visible interfaces, not authenticated workflow correctness.
+[View all 10 member-application screenshots](../SCREENSHOTS.md#member-application), including sign-in, desktop/mobile dashboards, ledger, room-search form, services, and account navigation.
 
-### Desktop
+The signed-in images below were captured from the existing member PWA using its configured UAT test account on 7 December 2026 (Asia/Kolkata). They do not depict the separate 15-screen UI candidate. Identity, contact, family, photo/signature, balance, and rate details are redacted. The availability search was read-only; no booking was confirmed. This screenshot session is additional evidence, not a full end-to-end or physical-device test.
 
-![Member portal desktop sign-in screen](../assets/screenshots/member-desktop.jpg)
+### Signed-in desktop dashboard
 
-*Actual member PWA at a desktop viewport, with empty input fields.*
+**Fresh UAT capture · redacted**
 
-### Narrow viewport
+![Signed-in desktop dashboard](../assets/screenshots/member-dashboard-desktop.jpg)
 
-<img src="../assets/screenshots/member-mobile.jpg" alt="Member portal sign-in page and installation prompt at a narrow browser viewport" width="320">
+Actual configured test-account session. Membership values, personal identity, dues amount, and financial status are obscured.
 
-*Browser capture of the PWA sign-in page and installation prompt. This is not a physical-phone test and does not depict the separate 15-screen UI candidate.*
+### Profile and family
+
+**Fresh UAT capture · redacted**
+
+![Profile and family](../assets/screenshots/member-profile.jpg)
+
+Actual profile page with identity, contact, family, address, photo, and signature content hidden. The app's subscription-availability notice is retained.
+
+### Room-availability results
+
+**Fresh UAT capture · redacted**
+
+![Room-availability results](../assets/screenshots/member-room-availability.jpg)
+
+Actual read-only availability search for an illustrative future stay and two adults. Rates are redacted. No room was confirmed or reserved.
 
 ## Sanitized architecture
 
