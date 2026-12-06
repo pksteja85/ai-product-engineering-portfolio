@@ -15,6 +15,22 @@ I directed the experience and integration requirements, supplied the visual refe
 
 After confirming that login worked, I requested a sideloadable Android build for testing. Replit Agent supported implementation, configuration changes, build preparation, and documented checks.
 
+## Product screenshots
+
+These are captures of the existing applications, not generated mockups. Club branding is shown with approval. No sign-in was performed and no member records or financial details are displayed. Screenshots demonstrate the visible interfaces, not authenticated workflow correctness.
+
+### Desktop
+
+![Member portal desktop sign-in screen](../assets/screenshots/member-desktop.jpg)
+
+*Actual member PWA at a desktop viewport, with empty input fields.*
+
+### Narrow viewport
+
+<img src="../assets/screenshots/member-mobile.jpg" alt="Member portal sign-in page and installation prompt at a narrow browser viewport" width="320">
+
+*Browser capture of the PWA sign-in page and installation prompt. This is not a physical-phone test and does not depict the separate 15-screen UI candidate.*
+
 ## Sanitized architecture
 
 This conceptual view summarizes the documented member-app connection to UAT. It is not an audited deployment map or a claim about the current production configuration.
