@@ -23,11 +23,33 @@ AI agents supported coding and technical investigation. My role was to keep that
 
 ## Product screenshots
 
-These are captures of the existing applications, not generated mockups. Club branding is shown with approval. No sign-in was performed and no member records or financial details are displayed. Screenshots demonstrate the visible interfaces, not authenticated workflow correctness.
+[View all 7 Club360 screenshots](../SCREENSHOTS.md#club360), including the staff sign-in, room configuration, receipt workspace, and document-number controls.
 
-![Club360 staff sign-in screen](../assets/screenshots/club360-desktop.jpg)
+The workflow captures below come from the application archive, not a new staff-session test. They are cropped or redacted to exclude staff identity, member records, operational metrics, and financial values. Their state should not be interpreted as the current release configuration.
 
-*Actual UAT staff sign-in screen with empty login fields. No authenticated operations are demonstrated by this image.*
+### Dashboard metrics
+
+**Archived capture · redacted**
+
+![Dashboard metrics](../assets/screenshots/club360-dashboard.jpg)
+
+Archived dashboard excerpt. Operational metrics and percentage deltas are redacted; this is not a current operational report.
+
+### Member directory
+
+**Archived capture · redacted**
+
+![Member directory](../assets/screenshots/club360-member-directory.jpg)
+
+Directory actions, search, and column structure. Staff identity and member rows are cropped or redacted; no member names, codes, or phone numbers are published.
+
+### Guest billing workspace
+
+**Archived capture · empty form**
+
+![Guest billing workspace](../assets/screenshots/club360-guest-billing.jpg)
+
+Guest-usage billing form before member or plan selection. Staff identity is cropped out. No bill was created for this gallery.
 
 ## Sanitized architecture
 
