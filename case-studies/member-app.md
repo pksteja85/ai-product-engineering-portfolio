@@ -15,6 +15,20 @@ I directed the experience and integration requirements, supplied the visual refe
 
 After confirming that login worked, I requested a sideloadable Android build for testing. Replit Agent supported implementation, configuration changes, build preparation, and documented checks.
 
+## Sanitized architecture
+
+This conceptual view summarizes the documented member-app connection to UAT. It is not an audited deployment map or a claim about the current production configuration.
+
+```mermaid
+flowchart LR
+    PWA["Member PWA"] --> Gateway["Member gateway"]
+    APK["Android-packaged member app"] --> Gateway
+    Gateway -->|Member bearer authentication| API["Member-specific UAT APIs"]
+    API --> Services["Profile and balance services"]
+```
+
+Boxes represent logical responsibilities, not necessarily separate processes or servers. The clients use member authentication rather than staff-session cookies. The Android build does not imply full offline operation or a published store release. The separate 15-screen UI candidate is intentionally omitted because it was not published as a replacement release. Replit Agent supports development and is not shown as a runtime dependency.
+
 ## Two distinct workstreams
 
 ### Existing PWA and Android build
