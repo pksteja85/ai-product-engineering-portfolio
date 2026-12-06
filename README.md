@@ -12,6 +12,9 @@ A curated portfolio of business applications and tools developed using AI-assist
 
 Published case studies distinguish implemented functionality from planned work and describe my contribution, technical decisions, validation evidence, and known limitations.
 
+## How I work
+[How I work with AI agents](workflow/how-i-work-with-ai-agents.md) — scoping, API reuse, review, validation, and honest release reporting.
+
 ## Evidence standard
 Claims about deployments, performance, adoption, or business impact will be included only with supporting evidence. Prototypes and simulations will be labeled explicitly.
 
